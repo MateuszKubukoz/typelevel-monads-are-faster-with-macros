@@ -1,0 +1,5 @@
+.scala-build/
+.bsp/
+.metals/
+.claude/
+lib/typelevel-monads.jar
